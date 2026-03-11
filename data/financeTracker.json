@@ -1,0 +1,21 @@
+{
+    "balance": -98,
+    "name": "Default Account",
+    "transactions": [
+        {
+            "date": "2024-03-28",
+            "amount": 1000,
+            "description": "none"
+        },
+        {
+            "date": "2024-03-28",
+            "amount": -98,
+            "description": "nazifa"
+        },
+        {
+            "date": "2024-03-28",
+            "amount": -1000,
+            "description": "nazifa2"
+        }
+    ]
+}
